@@ -1,0 +1,15 @@
+{
+  "asset":"WAROFTHEPEPE",
+  "name":"WAROFTHEPEPE",
+  "description":"WAROFTHEPEPE Pepe Project card",
+  "images":[
+    {
+      "type":"icon",
+      "data":"https://raw.githubusercontent.com/DazeOner/WAROFTHEPEPE-CARD-AND-ICON/main/WAROFTHEPEPE%20ICON.png"
+    },
+    {
+      "type":"large",
+      "data":"https://raw.githubusercontent.com/DazeOner/WAROFTHEPEPE-CARD-AND-ICON/main/FINAL%20now%20showing%20WAR%20OF%20THE%20PEPE.png"
+    }
+  ]
+}
